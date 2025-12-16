@@ -24,7 +24,7 @@
     "log-symbols": "^5.1.0",
     "log-update": "^5.0.1",
     "network-speed": "^2.1.1",
-    "next": "^15.1.0",
+    "next": "15.1.11",
     "node-cache": "^5.1.2",
     "ora": "^7.0.1",
     "prop-types": "^15.8.1",
